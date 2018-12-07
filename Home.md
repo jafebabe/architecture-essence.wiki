@@ -5,4 +5,4 @@ This wiki tells the stories, the problems to solve and "core" ideas behinds each
 This wiki is my self-study wiki to keeping the study notes of each software that I have used, built and studied. 
 
 ## The List
-Apache Spark
+[Apache Spark](https://github.com/jafebabe/architecture-essence/wiki/Apache-Spark)
