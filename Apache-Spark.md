@@ -1,4 +1,8 @@
 # RDD
+RDD definition
+RDD implementations : IgniteRDD
+RDD applications: DataFrame
+
 # Spark SQL
 ## Catalyst Framework
 ## DataFrame & DataSet
