@@ -1,5 +1,7 @@
 # RDD
-RDD definition
+RDD(a.k.a Resilient Distributed Datasets) is a distributed memory abstraction that allows program do in-memory calculation of large dataset.  Different from normal memory,  RDD is immutable.
+
+
 
 RDD implementations : IgniteRDD
 
