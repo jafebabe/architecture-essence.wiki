@@ -3,7 +3,7 @@ RDD(a.k.a Resilient Distributed Datasets) is a distributed memory abstraction th
 
 Comparing with DMS, RDD keeps linear track information of how RDD is generated and is much simplier for fault tolerant and failure recovery. RDD also provides a graceful de-grade when memory is not available with performance equals to normal workflow systems.
 
-Above RDD characteristics makes it very easy to develop fast in-memory data processing applications.  Spark streaming, machine learning library, Spark SQL, GraphX are all built upon RDD. RDD provides an abstact interface to applications and make it possible to run applications on customized RDD etc HDFS RDD, File System RDD, (which is the distributed in-memory with index enabled RDD implementation).
+Above RDD characteristics makes it very easy to develop fast in-memory data processing applications.  Spark streaming, machine learning library, Spark SQL, GraphX are all built upon RDD. RDD provides an abstact interface to applications and make it possible to run applications on customized RDD etc HDFS RDD, File System RDD, IgniteRDD (which is the distributed in-memory with index enabled RDD implementation).
 
 As RDD has to be derived from parent dependencies and is read only, it is not designed or optimized for ad-hoc random memory calculation applications. 
 
