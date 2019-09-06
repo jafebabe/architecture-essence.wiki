@@ -5,4 +5,11 @@ This wiki tells the stories, the problems to solve and "core" ideas behinds each
 This wiki is my self-study wiki to keeping the study notes of each software that I have used, built and studied. 
 
 ## The List
+
 [Apache Spark](https://github.com/jafebabe/architecture-essence/wiki/Apache-Spark)
+
+[ETL workflow](https://github.com/jafebabe/architecture-essence/wiki/ETL_Workflow)
+
+[High R/W Platform Service](https://github.com/jafebabe/architecture-essence/wiki/platform_service)
+
+[Serverless application](https://github.com/jafebabe/architecture-essence/wiki/serverless_apps)
